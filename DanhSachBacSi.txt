@@ -1,0 +1,31 @@
+BS001,Nguyen Van A,8,Noi tong quat,false,M,0901 234 567,15000000.0
+BS002,Tran Thi Mai,5,Nhi,false,F,0912 345 678,14000000.0
+BS003,Le Van Hung,12,Ngoai tong quat,false,M,0987 654 321,25000000.0
+BS004,Pham Thi Lan,8,Da lieu,false,F,0909 123 456,18000000.0
+BS005,Hoang Minh Tuan,25,Tim mach,true,M,0933 888 999,55000000.0
+BS006,Vu Hoang Khiem,muoi nam,San phu khoa,false,F,0945 678 910,22000000.0
+BS007,Ngo Van Nam,4,Chan thuong chinh hinh,false,M,0966 777 888,13500000.0
+BS008,Dang Thi Hoa,15,Mat,true,F,0911 222 333,35000000.0
+BS009,Bui Van Dat,7,Tai Mui Hong,false,M,0999 888 777,17000000.0
+BS010,Doan Thi Ngoc,9,Rang Ham Mat,false,F,0922 333 444,20000000.0
+
+BS011,Trinh Van Quyet,20,Than kinh,true,M,0955 666 777,45000000.0
+BS012,Nguyen Thu Ha,6,Noi tiet,false,F,0905 111 222,15500000.0
+BS013,Pham Le Vu,30,Ung buou,true,M
+BS014,Tran Van Tai,11,Hoi suc cap cuu,false,M,0977 123 123,24000000.0
+BS015,Le Thi Thanh,3,Dinh duong,false,F,0914 567 890,12000000.0
+BS016,Pham Van Long,18,Ngoai long nguc,false,M,0936 555 444,38000000.0
+BS017,Hoang Thi Yen,22,Y hoc co truyen,false,F,0918 222 111,40000000.0
+BS018,Vu Van Kien,14,Gay me hoi suc,false,M,0944 333 222,28000000.0
+BS019,Le Van Liem,5,Nhi,false,F,0903 456 789,muoi bon trieu
+BS020,Tran Van Son,9,Noi tong quat,false,M,0978 111 000,19000000.0
+BS021,Le Thi Kim,13,Da lieu,true,F,0969 000 111,32000000.0
+BS022,Pham Minh Tri,16,Tim mach,false,M,0915 987 654,34000000.0
+BS023,Hoang Le Linh,28,Ngoai than kinh,true,M,0934 567 123,58000000.0,ThongTinThua
+BS024,Truong Thi My,7,San phu khoa,false,F,0908 765 432,17500000.0
+BS025,Lam Van Hai,10,Chan doan hinh anh,false,M,0981 234 567,23000000.0
+BS026,Tran Tri Thuong,19,Huyet hoc,khong phai,F,0923 456 789,39000000.0
+BS027,Phan Van Sang,2,Ngoai,false,M,0911 111 111,10000000.0
+BS028,Nguyen Van Duc,16,Noi tong quat,false,M,0924 555 666,26000000.0
+BS029,Le Thi Mai,10,San phu khoa,false,F,0935 777 888,21000000.0
+BS030,Tran Van Hieu,21,Tim mach,true,M,0946 999 000,48000000.0
